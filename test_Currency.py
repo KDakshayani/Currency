@@ -1,7 +1,10 @@
-from Currency import inr_to_usd
+from Currency import inr_to_usd, usd_to_inr
 
-def test_conversion():
+def test_inr_to_usd():
     assert inr_to_usd(980) == 10
 
-def test_conversion2():
+def test_usd_to_inr():
+    assert usd_to_inr(10) == 980
+
+def test_second_conversion():
     assert inr_to_usd(1960) == 20

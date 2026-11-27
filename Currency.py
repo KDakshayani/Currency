@@ -3,10 +3,15 @@ import sys
 def inr_to_usd(inr):
     return inr / 98
 
+def usd_to_inr(usd):
+    return usd * 98
+
 if __name__ == "__main__":
-    inr = float(sys.argv[1])
+    choice = sys.argv[1]
+    amount = float(sys.argv[2])
 
-    usd = inr_to_usd(inr)
+    if choice == "INR":
+        print("USD:", inr_to_usd(amount))
 
-    print("INR:", inr)
-    print("USD:", usd)
+    elif choice == "USD":
+        print("INR:", usd_to_inr(amount))
